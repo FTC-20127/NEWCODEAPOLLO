@@ -27,12 +27,12 @@ public final class PollenRpmTable {
 
     public static double[][] TABLE = {
             //  dist (in)   total RPM   hood (0 close, 30 far)   flight time (s)
-            {   24,         5365,        0.0,                     0.36 },   // close
-            {   36,         5620,        6.0,                     0.40 },
-            {   48,         5905,       12.0,                     0.43 },
-            {   60,         6190,       18.0,                     0.455 },
-            {   72,         6465,       25.0,                     0.48 },
-            {   80,         6650,       30.0,                     0.50 },   // farthest = highest
+            {   24,         5465,        0.0,                     0.36 },   // close
+            {   36,         5720,        6.0,                     0.40 },
+            {   48,         6005,       12.0,                     0.43 },
+            {   60,         6090,       18.0,                     0.455 },
+            {   72,         6365,       25.0,                     0.48 },
+            {   80,         6550,       30.0,                     0.50 },   // farthest = highest
     };
 
     /** Total RPM for {@code distanceIn}, or NaN if distance is unknown. */
